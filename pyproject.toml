@@ -1,0 +1,25 @@
+[project]
+name = "product-defect-classification"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    # Core Deep Learning Frameworks
+    "tensorflow",
+    "keras-cv",
+    
+    # Data & Visualization
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "seaborn",
+
+    # Utilities & Computer Vision
+    "scikit-learn",     # For metrics and splitting
+    "Pillow",           # For image handling
+    "opencv-python",    # For cv2
+    "tqdm",             # For progress bars
+    "ipykernel",        
+]
+
